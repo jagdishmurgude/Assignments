@@ -1,0 +1,469 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #1f2d3d;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background-color: #133963;
+    color: #ffffff;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo-circle {
+    width: 46px;
+    height: 46px;
+    background-color: #f4c44e;
+    color: #133963;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.college-title h1 {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.college-title p {
+    font-size: 11px;
+    color: #d6e2f0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 4px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #f4c44e;
+}
+
+.nav-btn {
+    background-color: #f4c44e;
+    color: #133963 !important;
+    padding: 7px 16px !important;
+    border-radius: 5px;
+    font-weight: 700 !important;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #e0b03b;
+}
+
+.hero {
+    background: linear-gradient(rgba(13, 37, 65, 0.78), rgba(13, 37, 65, 0.78)),
+                url('https://thumbs.dreamstime.com/b/panoramic-view-rajwada-old-palace-now-dkte-society-textile-engineering-institute-collage-ichalkaranji-district-335034997.jpg') center/cover no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 18px;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto 32px;
+    color: #eef3f9;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.page-banner {
+    background: linear-gradient(rgba(13, 37, 65, 0.85), rgba(13, 37, 65, 0.85)),
+                url('https://thumbs.dreamstime.com/b/panoramic-view-rajwada-old-palace-now-dkte-society-textile-engineering-institute-collage-ichalkaranji-district-335034997.jpg') center/cover no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.page-banner p {
+    color: #d6e2f0;
+    font-size: 15px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #f4c44e;
+    color: #133963;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-btn:hover {
+    background-color: #e0b03b;
+    transform: translateY(-2px);
+}
+
+.cta-btn-outline {
+    display: inline-block;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #f4c44e;
+    padding: 10px 26px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cta-btn-outline:hover {
+    background-color: #f4c44e;
+    color: #133963;
+}
+
+.section {
+    padding: 65px 6%;
+    text-align: center;
+}
+
+.section-light {
+    background-color: #f9fbfd;
+}
+
+.section-tint {
+    background-color: #ebf1f8;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #133963;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #5f6f81;
+    margin-bottom: 40px;
+    font-size: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.stat-card {
+    background-color: #133963;
+    color: #ffffff;
+    padding: 28px 20px;
+    border-radius: 8px;
+    border-bottom: 4px solid #f4c44e;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #f4c44e;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: #d6e2f0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 26px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 32px 24px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    border-bottom: 4px solid #f4c44e;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 36px;
+    margin-bottom: 14px;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #133963;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #556575;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card-meta {
+    display: inline-block;
+    background-color: #ebf1f8;
+    color: #133963;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-top: 6px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+    align-items: start;
+}
+
+.info-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #133963;
+}
+
+.info-box h3 {
+    color: #133963;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.info-box p,
+.info-box li {
+    color: #4a5a6a;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.info-box ul {
+    padding-left: 18px;
+}
+
+.form-container {
+    background-color: #ffffff;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 38px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.auth-container {
+    max-width: 460px;
+}
+
+.form-container h3 {
+    color: #133963;
+    font-size: 22px;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.form-container .form-subtitle {
+    text-align: center;
+    color: #5f6f81;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #133963;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d0d7de;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #133963;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 95px;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #133963;
+    color: #ffffff;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #0d2a4a;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #556575;
+}
+
+.form-footer a {
+    color: #133963;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #133963;
+    color: #ffffff;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer-top {
+    padding: 36px 20px 26px;
+}
+
+.footer-top h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-top p {
+    font-size: 13px;
+    color: #d6e2f0;
+    margin-bottom: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 16px 20px;
+    font-size: 13px;
+    color: #c2d4e8;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    nav ul {
+        justify-content: center;
+        gap: 14px;
+    }
+    .hero {
+        padding: 90px 15px;
+    }
+    .hero h2 {
+        font-size: 30px;
+    }
+    .form-container {
+        padding: 24px;
+    }
+}
